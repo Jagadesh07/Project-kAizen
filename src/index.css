@@ -48,10 +48,20 @@
   font-display: swap;
 }
 
+@font-face {
+  font-family: "Manrope";
+  src: url("/fonts/manrope/Manrope-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+
 @theme {
   --font-bitcount: "Bitcount", sans-serif;
   --font-geist: "Geist", Arial, sans-serif;
   --font-orbitron: "Orbitron", sans-serif;
+  --font-manrope: "Manrope", sans-serif;
 }
 
 html,
@@ -63,7 +73,7 @@ body,
 body {
   margin: 0;
   background-color: #000;
-  font-family: "orbitron", Arial, sans-serif;
+  font-family: "Manrope", Arial, sans-serif;
 }
 
 .dot-field-container {
