@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "Geist";
+  src: url("/fonts/geist/Geist-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Bitcount";
+  src: url("/fonts/bitcount/BitcountSingle-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@theme {
+  --font-bitcount: "Bitcount", sans-serif;
+  --font-geist: "Geist", Arial, sans-serif;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  background-color: #000;
+  font-family: "Geist", Arial, sans-serif;
+}
+
+.dot-field-container {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+
+/* decay card styles */
+
+.content {
+  position: relative;
+}
+
+.svg {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  display: block;
+  will-change: transform;
+}
+
+.card-text {
+  position: absolute;
+  bottom: 1.2em;
+  letter-spacing: -0.5px;
+  font-weight: 900;
+  left: 1em;
+  font-size: 2.5rem;
+  line-height: 1.5em;
+}
+
+.card-text::first-line {
+  font-size: 4rem;
+}
+/*  */
